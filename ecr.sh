@@ -1,7 +1,9 @@
-aws ecr get-login-password --region us-west-1 | docker login --username AWS --password-stdin 978163710174.dkr.ecr.us-west-1.amazonaws.com
+aws ecr get-login-password --region ap-southeast-2 | docker login --username AWS --password-stdin 517025126008.dkr.ecr.ap-southeast-2.amazonaws.com
 
-docker build -t shammuuu .
 
-docker tag shammuuu:latest 978163710174.dkr.ecr.us-west-1.amazonaws.com/shammuuu:latest
+docker build -t repoo .
 
-docker push 978163710174.dkr.ecr.us-west-1.amazonaws.com/shammuuu:latest
+docker tag repoo:latest 517025126008.dkr.ecr.ap-southeast-2.amazonaws.com/repoo:latest
+
+
+docker push 517025126008.dkr.ecr.ap-southeast-2.amazonaws.com/repoo:latest
